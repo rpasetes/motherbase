@@ -3,7 +3,7 @@
     { "source": "/blyg", "destination": "/blyg/", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/blyg/:path(.*)", "destination": "https://blyxt.blyxt.workers.dev/:path" },
+    { "source": "/blyg/:path(.*)", "destination": "https://blyg-studio.blyxt.workers.dev/blyg/:path" },
     { "source": "/cards", "destination": "/cards/index.html" },
     { "source": "/cards/", "destination": "/cards/index.html" }
   ],
